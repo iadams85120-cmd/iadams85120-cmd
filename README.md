@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Ian
 
-<!--
-**iadams85120-cmd/iadams85120-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build data pipelines and AI automation that people can actually trust, which mostly means validating outputs, logging where data came from, and routing anything uncertain to a person instead of guessing.
 
-Here are some ideas to get you started:
+I started in clinical and research labs (Labcorp, Duke Human Vaccine Institute), where accuracy and documentation were part of every day, and moved into data and AI work: Python and SQL pipelines, PostgreSQL/PostGIS, LLM agents and document extraction, and AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+
+- [document-intake-pipeline](https://github.com/iadams85120-cmd/document-intake-pipeline): email-driven document extraction with rule-based and LLM extractors, validation, confidence scoring, prompt-injection defenses, and human review routing.
+
+**Working with:** Python, SQL, PostgreSQL, PostGIS, LLM APIs, LangGraph, Ollama, AWS, Docker, Linux, Git
+
+[LinkedIn](https://www.linkedin.com/in/ian-adams-248560232)
